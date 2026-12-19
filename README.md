@@ -26,7 +26,15 @@ The **Pilot tracker** records responses and objections from three gallery teams 
 
 Folio saves recordings, transcripts, tasks, and pilot notes in IndexedDB for the current browser profile and site address. Data does not sync between devices. Clearing site data removes it. CSV exports contain task details, not audio or pilot notes.
 
-Recording requires microphone permission and HTTPS or localhost. Live English transcription depends on browser support and may send audio to the browser provider. If transcription is unavailable, enter the transcript manually.
+Recording requires microphone permission and HTTPS or localhost. Live transcription depends on browser and language support and may send audio to the browser provider. If transcription is unavailable, enter the transcript manually.
+
+## Languages
+
+Choose English, Hindi, Marathi, or Bengali in the header. Changing the interface sets the default for new memos. Existing recordings, transcripts, and task descriptions stay in their original language.
+
+Use **Memo language** before recording, uploading, or editing a transcript. The choices are English (US or India), Hindi, Marathi, Bengali, Tamil, Telugu, Gujarati, Kannada, Malayalam, and Punjabi. Folio remembers your last choice for the next memo.
+
+For a clearer suggestion, start with the person's name and a comma, then give the action and due date. For example, `प्रिया, शुक्रवार तक भुगतान भेजें।` assigns the draft to प्रिया and suggests Friday. Indian locales support day/month/year dates such as `२५/१२/२०२६`, weekday names, and common words for today and tomorrow. Review suggestions before approval, especially when a word like `कल` could mean yesterday or tomorrow.
 
 ## Development
 
