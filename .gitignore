@@ -1,0 +1,23 @@
+# Dependencies and generated output
+node_modules/
+dist/
+.vite/
+coverage/
+*.log
+
+# Local configuration
+.env
+.env.*
+!.env.example
+*.local
+
+# Gallery records and exports
+/VA-02597-*.xlsx
+/payout-tasks*.csv
+~$*.xlsx
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
